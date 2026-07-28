@@ -72,3 +72,6 @@ Client
 Flask
   ↓
 SQLite
+
+### 2. SQLite에서 MySQL로 데이터베이스 전환
+
